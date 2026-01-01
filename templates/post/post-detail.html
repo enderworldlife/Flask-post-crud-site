@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block title %}
+{{ post.name }}
+{% endblock %}
+
+{% block body %}
+<h1>Пост: {{ post.name }}</h1>
+<p>____</p>
+<p>ID: {{ post.id }}</p>
+<p>{{ post.text }}</p>
+<p>{{ post.date }}</p>
+<a href="/post_delete/{{post.id}}">Удалить</a>
+<a href="/post_edit/{{post.id}}">Редактировать</a>
+{% endblock %}
+
+

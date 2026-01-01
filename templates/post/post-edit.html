@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Редактирование
+{% endblock %}
+
+{% block body %}
+<h1>Редактировать</h1>
+<!-- это очень легко у нас есть форма и у этой формы есть метод пост через который мы передаем в питон файл через запрос -->
+<form method="post"> 
+    <input type="text" name="name" id="name" placeholder="name" value="{{post.name}}">
+    <input type="text" name="text" id="text" placeholder="text" value="{{post.text}}">
+    <input type="submit" value="Change">
+</form>
+{% endblock %}
+
+

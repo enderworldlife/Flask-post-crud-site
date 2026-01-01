@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Регестрация
+{% endblock %}
+
+{% block body %}
+<h1>Регестрация</h1>
+<form method="post"> 
+    <input type="text" name="user_name" id="user_name" placeholder="name">
+    <input type="text" name="user_password" id="user_password" placeholder="password">
+    <input type="submit" value="Register">
+{% endblock %}
+
+

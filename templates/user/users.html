@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Пользователи
+{% endblock %}
+
+{% block body %}
+<h1>Посты</h1>
+<!-- здесь у нас должны появляться посты -->
+
+{% for i in users %}
+
+    <p>____</p>
+    <p>ID: {{ i.id }}</p>
+    <p>Name: {{ i.user_name }}</h2>
+    <p>Password: {{ i.user_password }}</p>
+    <p>{{ i.date }}</p>
+
+{% endfor %}
+
+{% endblock %}
+
+

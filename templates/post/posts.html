@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Посты
+{% endblock %}
+
+{% block body %}
+<h1>Посты</h1>
+<!-- здесь у нас должны появляться посты -->
+
+{% for i in posts %}
+
+    <p>____</p>
+    <p>ID: {{ i.id }}</p>
+    <p>Name: {{ i.name }}</h2>
+    <p>{{ i.text }}</p>
+    <p>{{ i.date }}</p>
+    <a href="/post/{{i.id}}">Детали</a>
+
+{% endfor %}
+
+{% endblock %}
+
+
